@@ -1,0 +1,6 @@
+@BSUIR_Kotov.API_HostAddress = http://localhost:5228
+
+GET {{BSUIR_Kotov.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

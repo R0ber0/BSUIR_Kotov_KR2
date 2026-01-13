@@ -1,0 +1,5 @@
+﻿@model BSUIR_Kotov.UI.ViewComponents.CartSummaryModel
+
+<a class="nav-link text-light" asp-area="" asp-controller="Cart" asp-action="Index">
+    <i class="bi bi-cart-fill me-1"></i> TEST CART: @Model.TotalCost.ToString("0.00") BYN (@Model.ItemCount)
+</a>

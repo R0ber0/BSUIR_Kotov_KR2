@@ -1,0 +1,23 @@
+﻿<ul class="navbar-nav ms-auto">
+    <li class="nav-item">
+        @await Component.InvokeAsync("CartSummary")
+    </li>
+    <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle text-light" href="#" id="userDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <img src="~/Images/avatar.png" alt="Avatar" width="30" height="30" class="rounded-circle me-1" />
+            user@gmail.com
+        </a>
+        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="userDropdown">
+            <li class="dropdown-header">
+                <img src="~/Images/avatar.png" alt="Avatar" width="50" height="50" class="rounded-circle d-block mx-auto" />
+                <p class="text-center">user@gmail.com</p>
+            </li>
+            <li><hr class="dropdown-divider"></li>
+            <li>
+                <form asp-area="" asp-controller="Account" asp-action="LogOut" method="post">
+                    <button type="submit" class="dropdown-item">Выход</button>
+                </form>
+            </li>
+        </ul>
+    </li>
+</ul>

@@ -1,0 +1,19 @@
+﻿@page
+@model BSUIR_Kotov.UI.Areas.Admin.Pages.EditModel
+
+<h2>Редактировать блюдо</h2>
+
+<form method="post" enctype="multipart/form-data">
+    <input type="hidden" asp-for="Dish.Id" />
+    <div class="form-group">
+        <label asp-for="Dish.Name">Название</label>
+        <input asp-for="Dish.Name" class="form-control" />
+    </div>
+   
+    <div class="form-group">
+        <label for="image">Новое изображение</label>
+        <input type="file" name="image" id="image" />
+        <p>Текущее: <img src="@Model.Dish.Image" width="100" /></p>
+    </div>
+    <button type="submit" class="btn btn-primary">Сохранить</button>
+</form>

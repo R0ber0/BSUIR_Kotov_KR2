@@ -1,0 +1,33 @@
+﻿@page
+@model BSUIR_Kotov.UI.Areas.Admin.Pages.CreateModel
+
+<h2>Создать блюдо</h2>
+
+<form method="post" enctype="multipart/form-data">
+    <div class="form-group">
+        <label asp-for="Dish.Name">Название</label>
+        <input asp-for="Dish.Name" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label asp-for="Dish.Description">Описание</label>
+        <input asp-for="Dish.Description" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label asp-for="Dish.Calories">Калории</label>
+        <input asp-for="Dish.Calories" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label asp-for="Dish.CategoryId">Категория</label>
+        <select asp-for="Dish.CategoryId" class="form-control">
+            @foreach (var cat in Model.Categories)
+            {
+                <option value="@cat.Id">@cat.Name</option>
+            }
+        </select>
+    </div>
+    <div class="form-group">
+        <label for="image">Изображение</label>
+        <input type="file" name="image" id="image" />
+    </div>
+    <button type="submit" class="btn btn-primary">Создать</button>
+</form>
